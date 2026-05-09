@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexory Labs | Premium Dijital Ajans</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    
+    <!-- Luxury Tech Preloader -->
+    <div class="oa-preloader" id="preloader">
+        <div class="preloader-bg-grid"></div>
+        <div class="preloader-content">
+            <div class="preloader-logo-glow">Nexory<span>Labs</span></div>
+            <div class="preloader-progress-wrapper">
+                <div class="preloader-progress-bar" id="preloader-fill"></div>
+            </div>
+            <div class="preloader-status">
+                <span id="preloader-percent">0%</span> • SİSTEMLER BAŞLATILIYOR
+            </div>
+        </div>
+    </div>
+    
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Back to Top -->
+    <div class="back-to-top" id="back-to-top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Header -->
+    <header class="oa-header">
+        <div class="oa-container header-inner">
+            <a href="#" class="oa-logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="url(#paint0_linear)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 17L12 22L22 17" stroke="url(#paint1_linear)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M2 12L12 17L22 12" stroke="url(#paint2_linear)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <defs>
+                        <linearGradient id="paint0_linear" x1="12" y1="2" x2="12" y2="12" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#FCB018"/>
+                            <stop offset="1" stop-color="#ff6b6b"/>
+                        </linearGradient>
+                        <linearGradient id="paint1_linear" x1="12" y1="17" x2="12" y2="22" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#FCB018"/>
+                            <stop offset="1" stop-color="#ff6b6b"/>
+                        </linearGradient>
+                        <linearGradient id="paint2_linear" x1="12" y1="12" x2="12" y2="17" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#FCB018"/>
+                            <stop offset="1" stop-color="#ff6b6b"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                Nexory<span>Labs</span>
+            </a>
+            <div class="header-right">
+                <a href="#contact" class="oa-contact-btn magnetic d-none d-md-flex">
+                    <span class="btn-text">İletişim</span>
+                    <div class="btn-icon"><i class="ri-arrow-right-line"></i></div>
+                </a>
+                <div class="oa-hamburger" id="menu-btn">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Fullscreen Menu -->
+    <div class="oa-fullscreen-menu" id="fullscreen-menu">
+        <div class="menu-bg-mesh"></div>
+        <div class="menu-content">
+            <a href="#home" class="menu-link"><span class="menu-num">01</span> Anasayfa</a>
+            <a href="#services" class="menu-link"><span class="menu-num">02</span> Hizmetlerimiz</a>
+            <a href="#showcase" class="menu-link"><span class="menu-num">03</span> Projelerimiz</a>
+            <a href="#faq" class="menu-link"><span class="menu-num">04</span> SSS</a>
+            <a href="#contact" class="menu-link"><span class="menu-num">05</span> İletişim</a>
+        </div>
+        <div class="menu-contact-info">
+            <a href="mailto:info@nexorylabs.com" class="hover-link">info@nexorylabs.com</a>
+            <a href="tel:+902164618280" class="hover-link">+90 216 461 82 80</a>
+        </div>
+    </div>
+
+    <!-- PREMIUM HERO SECTION (Concept 1 & 3 Combined) -->
+    <section class="oa-hero" id="home">
+        <!-- Intense Fluid Mesh Background -->
+        <div class="fluid-mesh-bg">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+        </div>
+        <div class="noise-overlay"></div>
+        
+        <div class="oa-container hero-split">
+            <!-- Left Side: Massive Typography -->
+            <div class="hero-content-left">
+                <div class="hero-badge load-anim delay-1">
+                    <div class="pulse-dot"></div>
+                    Yeni Nesil Lüks Dijital Ajans
+                </div>
+                
+                <h1 class="load-anim delay-2 massive-title">
+                    Sıradanlığı<br>Reddedin.<br>
+                    Markanızı<br><span class="animated-gradient-text">Geleceğe</span><br>Kodluyoruz.
+                </h1>
+                
+                <p class="load-anim delay-3 hero-desc">
+                    Sadece estetik değil, satış odaklı ve performans canavarı lüks dijital deneyimler üretiyoruz. İşletmenizi sektörün tartışmasız lideri konumuna taşıyoruz.
+                </p>
+                
+                <div class="banner-buttons load-anim delay-4">
+                    <a href="#contact" class="btn-primary magnetic">
+                        Projenizi Başlatın
+                        <div class="btn-icon-wrapper"><i class="ri-arrow-right-line"></i></div>
+                    </a>
+                    <a href="#services" class="btn-secondary magnetic">
+                        <i class="ri-play-circle-line"></i> Neler Yapıyoruz?
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side: Floating 3D Glass Objects -->
+            <div class="hero-visual-right load-anim delay-3">
+                <!-- Floating Card 1 -->
+                <div class="glass-float-obj obj-1 magnetic">
+                    <div class="obj-icon"><i class="ri-bar-chart-box-line"></i></div>
+                    <div class="obj-text">
+                        <h4>%340</h4>
+                        <p>Dönüşüm Artışı</p>
+                    </div>
+                </div>
+                <!-- Floating Card 2 -->
+                <div class="glass-float-obj obj-2 magnetic">
+                    <div class="obj-icon"><i class="ri-rocket-2-line"></i></div>
+                    <div class="obj-text">
+                        <h4>0.8sn</h4>
+                        <p>Yüklenme Hızı</p>
+                    </div>
+                </div>
+                <!-- Floating Sphere/Planet -->
+                <div class="dark-sphere"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Infinite Marquee (Trust Band) -->
+    <div class="marquee-section">
+        <div class="marquee-fade-left"></div>
+        <div class="marquee-fade-right"></div>
+        <div class="marquee-inner">
+            <span>YÜKSEK PERFORMANS</span>
+            <span class="dot">•</span>
+            <span>ÖDÜLLÜ TASARIM</span>
+            <span class="dot">•</span>
+            <span>%100 MOBİL UYUMLU</span>
+            <span class="dot">•</span>
+            <span>GELİŞMİŞ SEO</span>
+            <span class="dot">•</span>
+            <span>DÖNÜŞÜM ODAKLI</span>
+            <span class="dot">•</span>
+            <span>LÜKS ARAYÜZLER</span>
+            <span class="dot">•</span>
+            <!-- Repeat -->
+            <span>YÜKSEK PERFORMANS</span>
+            <span class="dot">•</span>
+            <span>ÖDÜLLÜ TASARIM</span>
+            <span class="dot">•</span>
+            <span>%100 MOBİL UYUMLU</span>
+            <span class="dot">•</span>
+            <span>GELİŞMİŞ SEO</span>
+            <span class="dot">•</span>
+            <span>DÖNÜŞÜM ODAKLI</span>
+            <span class="dot">•</span>
+            <span>LÜKS ARAYÜZLER</span>
+            <span class="dot">•</span>
+        </div>
+    </div>
+
+    <!-- Intro Text -->
+    <section class="oa-intro">
+        <div class="oa-container text-center">
+            <p class="intro-eyebrow reveal">FARKIMIZ NEDİR?</p>
+            <h2 class="reveal delay-1">Biz sadece web sitesi yapmıyoruz. Sizi ziyaret eden herkesi, size hayran bırakacak <span class="gradient-text">Satış Makineleri</span> kuruyoruz.</h2>
+        </div>
+    </section>
+
+    <!-- Massive Typographic Services List (Awwwards Style) -->
+    <section class="oa-services-list" id="services">
+        <div class="oa-container">
+            <div class="services-list-container reveal delay-2">
+                
+                <a href="#projects" class="s-list-item magnetic">
+                    <span class="s-list-num">01</span>
+                    <h3 class="s-list-title">Premium Web Tasarım</h3>
+                    <div class="s-list-icon"><i class="ri-arrow-right-up-line"></i></div>
+                </a>
+
+                <a href="#projects" class="s-list-item magnetic">
+                    <span class="s-list-num">02</span>
+                    <h3 class="s-list-title">Dijital Menü Sistemleri</h3>
+                    <div class="s-list-icon"><i class="ri-arrow-right-up-line"></i></div>
+                </a>
+
+                <a href="#projects" class="s-list-item magnetic">
+                    <span class="s-list-num">03</span>
+                    <h3 class="s-list-title">Sosyal Medya Yönetimi</h3>
+                    <div class="s-list-icon"><i class="ri-arrow-right-up-line"></i></div>
+                </a>
+
+                <a href="#projects" class="s-list-item magnetic">
+                    <span class="s-list-num">04</span>
+                    <h3 class="s-list-title">SEO & Performans</h3>
+                    <div class="s-list-icon"><i class="ri-arrow-right-up-line"></i></div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Dual Infinite Marquee Portfolio Showcase -->
+    <section class="oa-portfolio-marquee" id="projects">
+        <div class="oa-container">
+            <div class="section-header center reveal">
+                <p class="eyebrow">PORTFOLYO</p>
+                <h2>Tamamlanan <b>Projelerimiz.</b></h2>
+            </div>
+        </div>
+
+        <!-- TOP ROW (Scrolls Left) -->
+        <div class="portfolio-track-container reveal delay-1">
+            <div class="portfolio-track track-left">
+                <!-- SET 1 -->
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Data Analytics</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Code Dashboard</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Cyber Security</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Architecture Firm</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Premium E-Commerce</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Dev Portfolio</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Creative Agency</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Crypto App</h3></div></a>
+                <!-- SET 2 (Clone for infinite effect) -->
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Data Analytics</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Code Dashboard</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Cyber Security</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Architecture Firm</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Premium E-Commerce</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Dev Portfolio</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Creative Agency</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Crypto App</h3></div></a>
+            </div>
+        </div>
+
+        <!-- BOTTOM ROW (Scrolls Right) -->
+        <div class="portfolio-track-container reveal delay-2">
+            <div class="portfolio-track track-right">
+                <!-- SET 1 -->
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Coffee Shop</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Tech Blog</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Corporate Web</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Fintech Platform</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Startup Landing</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Design Studio</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Consulting Firm</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>QR Menu System</h3></div></a>
+                <!-- SET 2 (Clone for infinite effect) -->
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Coffee Shop</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Tech Blog</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Corporate Web</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Fintech Platform</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Startup Landing</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Design Studio</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>Consulting Firm</h3></div></a>
+                <a href="#" class="p-marquee-card"><img src="genel.jpg" alt="Proj"><div class="p-m-overlay"><h3>QR Menu System</h3></div></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- START: FEATURED CASE STUDY (iMac E-Commerce) -->
+    <!-- ========================================== -->
+    <section class="oa-featured-case" id="featured-case">
+        <div class="oa-container" style="display: flex; align-items: center; justify-content: space-between; gap: 140px; min-height: 80vh;">
+            
+            <!-- Left Side: iMac Mockup -->
+            <div class="case-imac-left reveal" style="flex: 1.2;">
+                <div class="imac-container">
+                    <div class="imac-screen-wrapper">
+                        <div class="imac-screen">
+                            <img src="wlp.webp" alt="E-Ticaret Projesi">
+                        </div>
+                        <div class="imac-logo"></div>
+                    </div>
+                    <div class="imac-stand"></div>
+                    <div class="imac-base"></div>
+                </div>
+            </div>
+
+            <!-- Right Side: E-Commerce Text -->
+            <div class="case-text-right reveal delay-1" style="flex: 1;">
+                <div class="case-eyebrow-pill">
+                    E-TİCARET ÇÖZÜMLERİ
+                </div>
+                
+                <h2 class="case-title">Online <span style="font-weight: 300;">Satışlarınızı</span> Artırın</h2>
+                <p class="case-desc">Kullanıcı dostu arayüz, güvenli ödeme sistemleri ve entegre kargo çözümleriyle eksiksiz e-ticaret siteleri kuruyoruz. Pazaryeri entegrasyonları ile satış kanallarınızı çoğaltın.</p>
+                
+                <ul class="case-check-list">
+                    <li><i class="ri-check-line"></i> Özel E-ticaret Web Sitesi</li>
+                    <li><i class="ri-check-line"></i> Trendyol, Hepsiburada, N11 Entegrasyonu</li>
+                    <li><i class="ri-check-line"></i> Ödeme ve Kargo Sistemi Kurulumu</li>
+                </ul>
+
+                <a href="#" class="btn-yellow magnetic">
+                    HEMEN BAŞLAYIN <div class="btn-circle-icon"><i class="ri-arrow-right-line"></i></div>
+                </a>
+            </div>
+
+        </div>
+    </section>
+    <!-- ========================================== -->
+    <!-- END: FEATURED CASE STUDY (iMac E-Commerce) -->
+    <!-- ========================================== -->
+
+    <!-- Bento Box Showcase -->
+    <section class="oa-showcase" id="showcase">
+        <div class="oa-container">
+            <div class="section-header center reveal">
+                <p class="eyebrow">MÜKEMMELLİĞE ODAKLI</p>
+                <h2>Teknoloji ve Tasarımın<br><b>Kusursuz Uyumu.</b></h2>
+            </div>
+            
+            <div class="bento-grid">
+                <!-- Bento Item 1 (Wide Top Left) -->
+                <div class="bento-item bento-large reveal">
+                    <div class="bento-glow"></div>
+                    <div class="bento-content">
+                        <div class="bento-text">
+                            <h3>Responsive & Mobil İlk Yaklaşım</h3>
+                            <p>Kullanıcıların %70'i sitenize telefondan girecek. Biz tasarıma mobilden başlıyor, her ekranda kusursuz bir deneyim sunuyoruz.</p>
+                        </div>
+                        <div class="bento-visual">
+                            <!-- Premium Glassmorphism UI -->
+                            <div class="glass-mockup">
+                                <div class="glass-sphere"></div>
+                                <div class="glass-card"></div>
+                                <div class="glass-card sm"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bento Item 2 (Square Top Right) -->
+                <div class="bento-item reveal delay-1">
+                    <div class="bento-glow"></div>
+                    <div class="bento-content">
+                        <div class="bento-icon"><i class="ri-rocket-fill"></i></div>
+                        <h3>Işık Hızında<br>Performans</h3>
+                        <p>Siteniz milisaniyeler içinde açılır. Google PageSpeed skorlarında zirveyi hedefleriz.</p>
+                    </div>
+                </div>
+                
+                <!-- Bento Item 3 (Square Bottom Left) -->
+                <div class="bento-item reveal delay-2">
+                    <div class="bento-glow"></div>
+                    <div class="bento-content">
+                        <div class="bento-icon"><i class="ri-shield-check-fill"></i></div>
+                        <h3>Sıfır Güvenlik<br>Açığı</h3>
+                        <p>Tüm verileriniz ve müşterileriniz en son teknoloji şifreleme ve güvenlik katmanlarıyla korunur.</p>
+                    </div>
+                </div>
+                
+                <!-- Bento Item 4 (Wide Bottom Right) -->
+                <div class="bento-item bento-large bento-reverse reveal delay-3">
+                    <div class="bento-glow"></div>
+                    <div class="bento-content">
+                        <div class="bento-visual">
+                            <div class="glass-mockup">
+                                <div class="glass-glow-ring"></div>
+                                <div class="chart-bars">
+                                    <div class="c-bar" style="height: 40%"></div>
+                                    <div class="c-bar" style="height: 70%"></div>
+                                    <div class="c-bar highlight" style="height: 100%"></div>
+                                    <div class="c-bar" style="height: 60%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bento-text">
+                            <h3>Dönüşüm Odaklı<br>Strateji</h3>
+                            <p>Sadece güzel görünmekle kalmaz. Tüm butonlar, renkler ve yerleşimler kullanıcıyı 'Satın Al' veya 'İletişime Geç' eylemine yönlendirmek için psikolojik olarak tasarlanır.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies We Use Section -->
+    <section class="oa-tech-stack" id="technologies">
+        <div class="oa-container">
+            <div class="section-header center reveal">
+                <p class="eyebrow">ALTYAPIMIZ</p>
+                <h2>Kullandığımız <span style="font-weight: 300;">Teknolojiler.</span></h2>
+            </div>
+            
+            <div class="tech-grid reveal delay-1">
+                <!-- Row 1 -->
+                <div class="tech-cell">
+                    <div class="tech-title">Tasarım</div>
+                    <div class="tech-icons">
+                        <i class="devicon-figma-plain colored"></i>
+                        <i class="devicon-sketch-line colored"></i>
+                        <i class="devicon-xd-plain colored"></i>
+                        <i class="devicon-photoshop-plain colored"></i>
+                        <i class="devicon-illustrator-plain colored"></i>
+                    </div>
+                </div>
+                <div class="tech-cell">
+                    <div class="tech-title">Veritabanı</div>
+                    <div class="tech-icons">
+                        <i class="devicon-postgresql-plain colored"></i>
+                        <i class="devicon-mysql-plain colored"></i>
+                        <i class="devicon-redis-plain colored"></i>
+                    </div>
+                </div>
+                <!-- Row 2 -->
+                <div class="tech-cell">
+                    <div class="tech-title">Frontend</div>
+                    <div class="tech-icons">
+                        <i class="devicon-vuejs-plain colored"></i>
+                        <i class="devicon-javascript-plain colored"></i>
+                        <i class="devicon-typescript-plain colored"></i>
+                        <i class="devicon-react-original colored"></i>
+                        <i class="devicon-sass-original colored"></i>
+                        <i class="devicon-bootstrap-plain colored"></i>
+                        <i class="devicon-tailwindcss-original colored"></i>
+                    </div>
+                </div>
+                <div class="tech-cell">
+                    <div class="tech-title">Bulut</div>
+                    <div class="tech-icons">
+                        <i class="devicon-firebase-plain colored"></i>
+                        <i class="devicon-digitalocean-original colored"></i>
+                        <i class="devicon-googlecloud-plain colored"></i>
+                    </div>
+                </div>
+                <!-- Row 3 -->
+                <div class="tech-cell">
+                    <div class="tech-title">Backend</div>
+                    <div class="tech-icons">
+                        <i class="devicon-dot-net-plain colored"></i>
+                        <span class="tech-text-icon">KUMSAL<small>panel</small></span>
+                        <i class="devicon-laravel-original colored"></i>
+                    </div>
+                </div>
+                <div class="tech-cell">
+                    <div class="tech-title">Planlama ve test etme</div>
+                    <div class="tech-icons">
+                        <i class="devicon-jira-plain colored"></i>
+                        <i class="devicon-confluence-original colored"></i>
+                        <i class="devicon-google-plain colored"></i>
+                        <i class="devicon-postman-plain colored"></i>
+                        <i class="devicon-selenium-original colored"></i>
+                    </div>
+                </div>
+                <!-- Row 4 -->
+                <div class="tech-cell">
+                    <div class="tech-title">Mobil</div>
+                    <div class="tech-icons">
+                        <i class="devicon-flutter-plain colored"></i>
+                    </div>
+                </div>
+                <div class="tech-cell">
+                    <div class="tech-title">Devops</div>
+                    <div class="tech-icons">
+                        <i class="devicon-git-plain colored"></i>
+                        <i class="devicon-docker-plain colored"></i>
+                        <i class="devicon-kubernetes-plain colored"></i>
+                        <i class="devicon-gitlab-plain colored"></i>
+                        <i class="devicon-nginx-original colored"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="oa-stats">
+        <div class="oa-container">
+            <div class="stats-wrapper">
+                <div class="stat-item reveal">
+                    <div class="stat-num counter" data-target="150">0</div><span class="plus">+</span>
+                    <div class="stat-text">Mutlu Müşteri</div>
+                </div>
+                <div class="divider"></div>
+                <div class="stat-item reveal delay-1">
+                    <div class="stat-num counter" data-target="99">0</div><span class="plus">%</span>
+                    <div class="stat-text">Memnuniyet Oranı</div>
+                </div>
+                <div class="divider"></div>
+                <div class="stat-item reveal delay-2">
+                    <div class="stat-num counter" data-target="24">0</div><span class="plus">/7</span>
+                    <div class="stat-text">Kesintisiz Destek</div>
+                </div>
+                <div class="divider"></div>
+                <div class="stat-item reveal delay-3">
+                    <div class="stat-num counter" data-target="5">0</div><span class="plus">X</span>
+                    <div class="stat-text">Ortalama Büyüme</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="oa-faq" id="faq">
+        <div class="oa-container">
+            <div class="faq-container">
+                <div class="faq-left reveal">
+                    <p class="eyebrow">MERAK EDİLENLER</p>
+                    <h2>Aklınızdaki<br><b>Sorular.</b></h2>
+                    <p class="faq-desc">Projenize başlamadan önce bilmeniz gereken tüm detayları şeffaflıkla paylaşıyoruz. Başka bir sorunuz varsa bize ulaşın.</p>
+                    <a href="#contact" class="btn-secondary mt-4">İletişime Geçin <i class="ri-arrow-right-line"></i></a>
+                </div>
+                <div class="faq-list">
+                    <div class="faq-item reveal delay-1">
+                        <div class="faq-q">
+                            <span>Süreç nasıl işliyor?</span>
+                            <div class="faq-icon"><i class="ri-add-line"></i></div>
+                        </div>
+                        <div class="faq-a">
+                            <p>İlk toplantıda sizi dinliyor, hedeflerinizi anlıyoruz. Ardından rakip analizi ve UI/UX stratejisi belirliyoruz. Tasarım onayınızdan sonra kodlama aşamasına geçiyor ve projeyi test ederek yayına alıyoruz.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal delay-2">
+                        <div class="faq-q">
+                            <span>Projeler ne kadar sürede teslim edilir?</span>
+                            <div class="faq-icon"><i class="ri-add-line"></i></div>
+                        </div>
+                        <div class="faq-a">
+                            <p>Basit QR menü ve landing page projeleri 1-2 haftada tamamlanır. Kapsamlı kurumsal web siteleri ve e-ticaret projeleri detaylarına göre 3-5 hafta sürebilmektedir. Tüm takvim önceden belirlenir.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal delay-3">
+                        <div class="faq-q">
+                            <span>Neden sizi tercih etmeliyim?</span>
+                            <div class="faq-icon"><i class="ri-add-line"></i></div>
+                        </div>
+                        <div class="faq-a">
+                            <p>Çünkü biz hazır şablon kullanmıyoruz. İşletmenizin prestijini artıracak, modern, çok hızlı çalışan ve sadece güzel görünmekle kalmayıp doğrudan satışlarınızı artırmaya odaklanan 'Satış Makineleri' üretiyoruz.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="oa-footer" id="contact" style="position: relative; overflow: hidden;">
+        
+        <!-- ========================================== -->
+        <!-- START: BACKGROUND MARQUEE (ITEM 4)         -->
+        <!-- (Kolayca kaldırılabilir / Easy to remove)  -->
+        <!-- ========================================== -->
+        <div class="bg-marquee-container">
+            <div class="bg-marquee-track">
+                <span>NEXORY LABS DIGITAL EXCELLENCE — </span>
+                <span>NEXORY LABS DIGITAL EXCELLENCE — </span>
+            </div>
+        </div>
+        <!-- ========================================== -->
+        <!-- END: BACKGROUND MARQUEE (ITEM 4)           -->
+        <!-- ========================================== -->
+
+        <div class="oa-container" style="position: relative; z-index: 2;">
+            <div class="cta-box reveal">
+                <div class="cta-glow"></div>
+                <div class="cta-content">
+                    <h2>Projeyi Hayata Geçirme<br><b>Zamanı Geldi.</b></h2>
+                    <p>Sıradanlığı geride bırakın. Markanızı dijitalde hak ettiği lüks ve premium konuma birlikte taşıyalım.</p>
+                    <a href="#" class="btn-primary" style="background: #fff; color: #000; margin-top: 30px;">
+                        <i class="ri-whatsapp-line" style="font-size: 1.2rem; margin-right: 8px;"></i> Hemen Teklif Alın
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom-grid reveal delay-1">
+                <div class="footer-brand">
+                    <div class="f-logo">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-right: 10px;">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="#FCB018" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 17L12 22L22 17" stroke="#ff6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 12L12 17L22 12" stroke="#FCB018" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        NexoryLabs
+                    </div>
+                    <p class="brand-desc">Hırslı markalar için sınıfının en iyisi dijital deneyimler, elit yazılımlar ve büyüme stratejileri tasarlayan yeni nesil teknoloji ajansı.</p>
+                    <div class="f-social">
+                        <a href="#"><i class="ri-instagram-line"></i></a>
+                        <a href="#"><i class="ri-twitter-x-line"></i></a>
+                        <a href="#"><i class="ri-linkedin-fill"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="f-col">
+                        <h4>Hizmetler</h4>
+                        <ul>
+                            <li><a href="#">Premium Web Tasarım</a></li>
+                            <li><a href="#">E-Ticaret Sistemleri</a></li>
+                            <li><a href="#">Akıllı QR Menü</a></li>
+                            <li><a href="#">Sosyal Medya Yönetimi</a></li>
+                        </ul>
+                    </div>
+                    <div class="f-col">
+                        <h4>Ajans</h4>
+                        <ul>
+                            <li><a href="#showcase">Projelerimiz</a></li>
+                            <li><a href="#faq">Sıkça Sorulanlar</a></li>
+                            <li><a href="#">Hakkımızda</a></li>
+                            <li><a href="#contact">İletişim</a></li>
+                        </ul>
+                    </div>
+                    <div class="f-col">
+                        <h4>İletişim</h4>
+                        <ul class="contact-info-list">
+                            <li><i class="ri-mail-line"></i> info@nexorylabs.com</li>
+                            <li><i class="ri-phone-line"></i> +90 216 461 82 80</li>
+                            <li><i class="ri-map-pin-line"></i> İstanbul, Türkiye</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-copyright reveal delay-2">
+                <p>&copy; 2024 Nexory Labs. Tüm Hakları Saklıdır.</p>
+                <div class="copyright-links">
+                    <a href="gizlilik.html">Gizlilik Politikası</a>
+                    <a href="sartlar.html">Kullanım Şartları</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Premium Cookie Consent -->
+    <div class="cookie-consent" id="cookie-consent">
+        <div class="cookie-content">
+            <div class="cookie-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/>
+                    <path d="M8.5 8.5v.01"/><path d="M16 12.5v.01"/><path d="M12 16v.01"/><path d="M11 11v.01"/><path d="M8 14.5v.01"/>
+                </svg>
+            </div>
+            <div class="cookie-text">
+                <h4>Çerez Tercihleri</h4>
+                <p>Size daha lüks ve kusursuz bir deneyim sunmak için çerezleri kullanıyoruz. Sitemizi kullanarak gizlilik politikamızı kabul etmiş sayılırsınız.</p>
+            </div>
+        </div>
+        <div class="cookie-buttons">
+            <button class="btn-cookie-accept" id="accept-cookies">Kabul Et</button>
+            <button class="btn-cookie-reject" id="reject-cookies">Reddet</button>
+        </div>
+    </div>
+
+
+
+    <!-- Lenis Smooth Scroll (Ultra Premium Scroll) -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
